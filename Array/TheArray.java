@@ -1,4 +1,4 @@
-public class Demo {
+public class TheArray {
     public static void main(String[] args) {
         
         // create array of type int

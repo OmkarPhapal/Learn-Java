@@ -25,6 +25,7 @@ public class Operators {
 
 
         // Relational operators (<, >, <=, >=, ==, !=)
+
         // int x = 5;
         // int y = 6;
         // System.out.println(x < y);
@@ -36,6 +37,7 @@ public class Operators {
 
 
         // Logical operators (&&, ||, !)
+
         // int x = 7;
         // int y = 5;
         // int a = 5;
@@ -48,6 +50,7 @@ public class Operators {
 
 
         // Ternary Operator (?:)
+
         int n = 8;
         int result = 0;
 

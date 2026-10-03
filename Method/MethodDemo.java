@@ -16,7 +16,7 @@ class Computer {
 }
 
 
-public class Demo {
+public class MethodDemo {
     public static void main(String[] args){
 
         Computer obj = new Computer();
