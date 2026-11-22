@@ -2,7 +2,6 @@ public class Main {
     public static void main(String[] args) {
         
         VeryAdvCalc obj = new VeryAdvCalc();
-        
         System.out.println("Addition: " + obj.add(10, 15));
         System.out.println("Subtraction: " + obj.sub(20, 15));
         System.out.println("Multiplication: " + obj.multi(2, 15));

@@ -1,6 +1,8 @@
 public class VeryAdvCalc extends AdvCalc{
-    
-    public double power(int n1, int n2){
-        return Math.pow(n1, n2);
-    }
+    public VeryAdvCalc() {
+   }
+
+   public double power(int var1, int var2) {
+      return Math.pow((double)var1, (double)var2);
+   }
 }
