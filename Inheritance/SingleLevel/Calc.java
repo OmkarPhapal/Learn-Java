@@ -1,3 +1,5 @@
+package Inheritance.SingleLevel;
+
 class Calc{
     
     int add(int n1, int n2){
