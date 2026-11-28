@@ -1,4 +1,4 @@
-package Inheritance.ThisAndSuperMethod;
+package ThisAndSuper;
 
 class A { //extends Object class by default
     
@@ -14,6 +14,7 @@ class A { //extends Object class by default
 }
 
 class B extends A {
+    int a = 10;
 
     B() {
         super();
@@ -27,9 +28,10 @@ class B extends A {
 }
 
 
-public class TheDemo {
+public class AccessConstructor {
     public static void main(String[] args) {
         
         B obj = new B(5);
+        System.out.println(obj.a);
     }
 }
